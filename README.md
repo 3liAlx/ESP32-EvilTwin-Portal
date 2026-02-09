@@ -1,28 +1,40 @@
-1. إعدادات برنامج Arduino IDE
-تأكد من اختيار اللوحة الصحيحة قبل الرفع:
+1. Arduino IDE settings
+Ensure you have selected the correct board before uploading:
 
-اذهب إلى قائمة Tools > Board.
 
-اختر ESP32 Dev Module (أو النوع الذي تملكه مثل DOIT ESP32 DEVKIT V1).
+Go to Tools > Board.
 
-تأكد من اختيار المنفذ (Port) الصحيح المتصل بالقطعة.
 
-2. ملاحظات تقنية هامة للـ ESP32
-سرعة القراءة (Serial Monitor): تأكد أن سرعة الـ Serial Monitor مضبوطة على 115200 لتشاهد المخرجات (مثل كلمة السر التي سيتم اصطيادها).
+Select ESP32 Dev Module (or the type you have, such as DOIT ESP32 DEVKIT V1).
 
-ثبات الطاقة: الـ ESP32 يستهلك طاقة أكبر من ESP8266 عند تفعيل الـ WiFi، لذا يفضل توصيله بمصدر طاقة جيد.
 
-أمان المتصفح: بما أنك تستخدم "Captive Portal" (صفحة تسجيل دخول إجبارية)، فستظهر الهواتف تنبيهاً للمستخدم بأن "الشبكة لا تملك اتصالاً بالإنترنت"، وهذا أمر طبيعي في هذا النوع من الأكواد.
+Ensure you have selected the correct port connected to the module.
 
-3. كيفية تشغيل الأداة (خطوة بخطوة)
-قم برفع الكود للقطعة.
 
-افتح هاتفك وابحث عن شبكة WiFi باسم "Dr. Hacker" (كلمة السر: 0123456789).
+2. Important technical notes for ESP32
+Serial Monitor speed: Make sure the Serial Monitor speed is set to 115200 to see the output (such as the password that will be captured).
 
-بمجرد الاتصال، افتح المتصفح واكتب أي عنوان (أو انتظر ظهور صفحة الإدارة تلقائياً).
 
-في صفحة الإدارة، اختر الشبكة المستهدفة واضغط على Start EvilTwin.
+Power stability: The ESP32 consumes more power than the ESP8266 when WiFi is enabled, so it is preferable to connect it to a good power source.
 
-الآن ستختفي شبكة "Dr. Hacker" وتظهر شبكة بنفس اسم الشبكة المستهدفة وبدون كلمة سر.
 
-عندما يتصل الضحية ويدخل كلمة السر، ستظهر لك فوراً في صفحة الإدارة (بعد العودة لشبكة Dr. Hacker) أو في الـ Serial Monitor.
+Browser security: Since you are using "Captive Portal" (mandatory login page), phones will display an alert to the user that "the network does not have an internet connection", which is normal for this type of code.
+
+
+3. How to run the tool (step by step)
+Upload the code to the module.
+
+
+Open your phone and search for a WiFi network named "Hacker" (password: 0123456789).
+
+
+Once connected, open your browser and type in any address (or wait for the management page to appear automatically).
+
+
+On the management page, select the target network and press Start EvilTwin.
+
+
+Now the "Dr. Hacker" network will disappear and a network with the same name as the target network will appear without a password.
+
+
+When the victim connects and enters the password, it will immediately appear on the management page (after returning to the Dr. Hacker network) or in the Serial Monitor.
